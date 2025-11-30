@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile</title>
+    <link rel="stylesheet" href="profile.css" />
+  </head>
+  <body>
+    <div class="profile-container">
+      <div class="card">
+        <div class="profile-img">
+          <img src="<%= user.profilePic %>" id="profileImage" alt="Profile" />
+        </div>
+
+        <h2 id="profileName">UserName: <%= user.name %></h2>
+        <p id="profileEmail">Email: <%= user.email %></p>
+
+        <button class="logout-btn">
+          <a href="/">Logout</a>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
